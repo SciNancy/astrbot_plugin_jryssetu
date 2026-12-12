@@ -2,3 +2,5 @@ avatars/
 __pycache__/
 backgroundFolder/images/
 *.pyc
+font/*-Regular.ttf
+font/*-Regular.OFL.txt
